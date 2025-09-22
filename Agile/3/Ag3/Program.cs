@@ -1,77 +1,50 @@
-﻿using System;
-
-class Athlete
+﻿class Athlete
 {
-    public string AthleteName { get; set; }
-    public double PersonalBest { get; set; }
+    public string Name;
+    public double PersonalBest;
 
     public Athlete(string name, double personalBest)
     {
-        AthleteName = name;
+        Name = name;
         PersonalBest = personalBest;
-    }
-
-    public virtual void ImprovePerformance()
-    {
-        Console.WriteLine($"{AthleteName} улучшает результат.");
-    }
-
-    public override string ToString()
-    {
-        return $"{AthleteName}, личный лучший результат: {PersonalBest}";
     }
 }
 
 class Sprinter : Athlete
 {
-    public int SprintDistance { get; set; }
+    public int Distance;
 
     public Sprinter(string name, double personalBest, int distance)
         : base(name, personalBest)
     {
-        SprintDistance = distance;
+        Distance = distance;
     }
 
-    public override void ImprovePerformance()
+    public void ImprovePerformance()
     {
-        double improvementFactor = SprintDistance <= 100 ? 0.05 : 0.1;
-        PersonalBest -= improvementFactor;
-        Console.WriteLine($"{AthleteName} улучшил результат на дистанции {SprintDistance}м! Новый результат: {PersonalBest:F2} сек.");
+        double improvement = Distance <= 100 ? 0.05 : 0.1;
+        PersonalBest -= improvement;
+        Console.WriteLine($"{Name} теперь бежит {Distance}м за {PersonalBest:F2} сек.");
     }
 }
 
 class Jumper : Athlete
 {
-    public string JumpCategory { get; set; }
+    public string Category;
 
     public Jumper(string name, double personalBest, string category)
         : base(name, personalBest)
     {
-        JumpCategory = category;
+        Category = category;
     }
 
-    public override void ImprovePerformance()
+    public void ImprovePerformance()
     {
-        double improvement = 0;
-
-        switch (JumpCategory.ToLower())
-        {
-            case "длина":
-                improvement = 0.1;
-                break;
-            case "высота":
-                improvement = 0.05;
-                break;
-            case "тройной":
-                improvement = 0.15;
-                break;
-            default:
-                improvement = 0.08;
-                break;
-        }
+        double improvement = Category == "длина" ? 0.1 :
+                             Category == "высота" ? 0.05 : 0.15;
 
         PersonalBest += improvement;
-        Console.WriteLine($"{AthleteName} улучшил результат в категории прыжков ({JumpCategory}) Новый результат: {PersonalBest:F2} м.");
+        Console.WriteLine($"{Name} теперь прыгает в {Category} на {PersonalBest:F2} м.");
     }
 }
 
@@ -82,13 +55,7 @@ class Program
         Sprinter sprinter = new Sprinter("Усэйн Болт", 9.58, 100);
         Jumper jumper = new Jumper("Хавьер Сотомайор", 2.45, "высота");
 
-        Console.WriteLine(sprinter);
-        Console.WriteLine(jumper);
-
         sprinter.ImprovePerformance();
         jumper.ImprovePerformance();
-
-        Console.WriteLine(sprinter);
-        Console.WriteLine(jumper);
     }
 }
