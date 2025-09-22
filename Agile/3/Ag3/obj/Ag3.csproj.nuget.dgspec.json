@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Rusik\\Documents\\DOMASHKA\\Agile\\3\\Ag3\\Ag3.csproj": {}
+    "C:\\Users\\Rusik\\Documents\\DOMASHKA\\SegodnyaCsharp\\Agile\\3\\Ag3\\Ag3.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Rusik\\Documents\\DOMASHKA\\Agile\\3\\Ag3\\Ag3.csproj": {
+    "C:\\Users\\Rusik\\Documents\\DOMASHKA\\SegodnyaCsharp\\Agile\\3\\Ag3\\Ag3.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Rusik\\Documents\\DOMASHKA\\Agile\\3\\Ag3\\Ag3.csproj",
+        "projectUniqueName": "C:\\Users\\Rusik\\Documents\\DOMASHKA\\SegodnyaCsharp\\Agile\\3\\Ag3\\Ag3.csproj",
         "projectName": "Ag3",
-        "projectPath": "C:\\Users\\Rusik\\Documents\\DOMASHKA\\Agile\\3\\Ag3\\Ag3.csproj",
+        "projectPath": "C:\\Users\\Rusik\\Documents\\DOMASHKA\\SegodnyaCsharp\\Agile\\3\\Ag3\\Ag3.csproj",
         "packagesPath": "C:\\Users\\Rusik\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Rusik\\Documents\\DOMASHKA\\Agile\\3\\Ag3\\obj\\",
+        "outputPath": "C:\\Users\\Rusik\\Documents\\DOMASHKA\\SegodnyaCsharp\\Agile\\3\\Ag3\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
