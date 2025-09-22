@@ -1,0 +1,14 @@
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\bin\Debug\net8.0\AAgile.exe
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\bin\Debug\net8.0\AAgile.deps.json
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\bin\Debug\net8.0\AAgile.runtimeconfig.json
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\bin\Debug\net8.0\AAgile.dll
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\bin\Debug\net8.0\AAgile.pdb
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\obj\Debug\net8.0\AAgile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\obj\Debug\net8.0\AAgile.AssemblyInfoInputs.cache
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\obj\Debug\net8.0\AAgile.AssemblyInfo.cs
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\obj\Debug\net8.0\AAgile.csproj.CoreCompileInputs.cache
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\obj\Debug\net8.0\AAgile.dll
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\obj\Debug\net8.0\refint\AAgile.dll
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\obj\Debug\net8.0\AAgile.pdb
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\obj\Debug\net8.0\AAgile.genruntimeconfig.cache
+C:\Users\Rusik\Documents\DOMASHKA\Agile\AAgile\obj\Debug\net8.0\ref\AAgile.dll

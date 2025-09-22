@@ -1,0 +1,14 @@
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\bin\Debug\net8.0\Ag3.exe
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\bin\Debug\net8.0\Ag3.deps.json
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\bin\Debug\net8.0\Ag3.runtimeconfig.json
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\bin\Debug\net8.0\Ag3.dll
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\bin\Debug\net8.0\Ag3.pdb
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\obj\Debug\net8.0\Ag3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\obj\Debug\net8.0\Ag3.AssemblyInfoInputs.cache
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\obj\Debug\net8.0\Ag3.AssemblyInfo.cs
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\obj\Debug\net8.0\Ag3.csproj.CoreCompileInputs.cache
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\obj\Debug\net8.0\Ag3.dll
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\obj\Debug\net8.0\refint\Ag3.dll
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\obj\Debug\net8.0\Ag3.pdb
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\obj\Debug\net8.0\Ag3.genruntimeconfig.cache
+C:\Users\Rusik\Documents\DOMASHKA\Agile\3\Ag3\obj\Debug\net8.0\ref\Ag3.dll
